@@ -19,5 +19,5 @@ Which ever package you are using, install it using the usual AREDN installation 
 
 The first time you install Raven, it may take a little time to complete as it must make changes to the node's firewall and create some initial configuration.
 
-Once installed you can start using it (see [Getting Started](GettingStated)).
+Once installed you can start using it (see [Getting Started](Getting-Started)).
 
