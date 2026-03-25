@@ -1,4 +1,4 @@
-## Launching the app
+# Launching the app
 
 A Raven instance is unique to the node it's installed on. It's your place to send and receive message. This means you **must** be logged into your node to access Raven. If you are logged in, you'll see the Raven icon in the left hand icon bar.
 
@@ -6,7 +6,7 @@ A Raven instance is unique to the node it's installed on. It's your place to sen
 
 Here you see the Raven icon outlined in red. Clicking this icon launches the Raven application in a new browser tab.
 
-## Main page
+# Main page
 
 Below is the main screen with each of the four main application areas circled in a different color.
 
@@ -26,18 +26,18 @@ You can select different channels here just by clicking on their names.
 
 Each channel is badged showing how many unread messages are currently waiting.
 
-### Nodes (show in blue)
+## Nodes (show in blue)
 
 Nodes is an actively updating list of recently seen nodes. Every time a node sends out a message is will appear at the top of this list. This gives you some idea of who is active on the platform.
 
 The top of the Node list has a filter box allowing you to search for nodes based on their name and platform.
 
-### Message Composer (show in yellow)
+## Message Composer (show in yellow)
 
 The message compose is where you write and post your messages to the currently selected channel. On the bottom/right of the compose screen is a character counter letting you know how long you message can be and how much more you can type.
 
 Some channels, such as the AREDN one, let you post images which are shared with other users.
 
-### Messages (show in orange)
+## Messages (show in orange)
 
 This shows the most recently received messags on the currently selected channel.
