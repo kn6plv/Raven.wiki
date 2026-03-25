@@ -24,9 +24,13 @@ Of these AREDN is the default and is shared with everyone running Raven. It cann
 
 You can select different channels here just by clicking on their names.
 
+Each channel is badged showing how many unread messages are currently waiting.
+
 ### Nodes (show in blue)
 
 Nodes is an actively updating list of recently seen nodes. Every time a node sends out a message is will appear at the top of this list. This gives you some idea of who is active on the platform.
+
+The top of the Node list has a filter box allowing you to search for nodes based on their name and platform.
 
 ### Message Composer (show in yellow)
 
