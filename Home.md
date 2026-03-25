@@ -5,6 +5,7 @@ Raven is a decentralized mesh messaging platform for AREDN© with the ability to
 * [Configuring Channels](Configuring-Channels)
 
 * [Integrating with other mesh platforms](Integrations)
+* [Bridges](Bridges)
 > * [Meshtastic](Meshtastic)
 > * [MeshCore](MeshCore)
 
