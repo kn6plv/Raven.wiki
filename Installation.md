@@ -1,0 +1,1 @@
+Raven can be installed on any AREDN node. However, we recommend you install it on your primary node (the one you reach from localnode.local.mesh) and one with plenty of free FLASH and RAM.
