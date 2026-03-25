@@ -1,6 +1,6 @@
 While Raven can be installed on any AREDN node, we have some recommendations for the best experience.
 
-## Node Recommendations
+# Node Recommendations
 
 We recommend choosing a node with the following characteristics:
 
@@ -8,7 +8,7 @@ We recommend choosing a node with the following characteristics:
 * Pick a node with plenty of RAM. RAM is used to store large shared messages (e.g. images).
 * Pick a node with plenty of FLASH. FLASH is used to persist messages.
 
-## Installing the Raven package
+# Installing the Raven package
 
 You can find the latest Raven installation package here https://github.com/kn6plv/Raven We distribute Raven as two different packages; an IPK and an APK.
 
