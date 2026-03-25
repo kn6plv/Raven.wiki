@@ -12,7 +12,7 @@ Below is the main screen with each of the four main application areas circled in
 
 <img width="889" height="472" alt="Main Application" src="https://github.com/user-attachments/assets/856c9704-2e8f-427f-ae2e-af1378270f32" />
 
-### Channels (show in red)
+## Channels (show in red)
 
 Channels are where you have conversations with other users of Raven (or Meshtastic or MeshCore ... but more on that later). By default you have three channels:
 
