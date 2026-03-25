@@ -8,5 +8,8 @@ Here you see the Raven icon outlined in red. Clicking this icon launches the Rav
 
 ## Main page
 
+Below is the main screen with each of the four main application areas circled in a different color.
+
+<img width="900" height="585" alt="Basic copy" src="https://github.com/user-attachments/assets/f6c82f25-c74e-4557-82cf-493becb78763" />
 
 
