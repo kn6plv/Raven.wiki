@@ -12,10 +12,28 @@ Below is the main screen with each of the four main application areas circled in
 
 <img width="889" height="472" alt="Main Application" src="https://github.com/user-attachments/assets/856c9704-2e8f-427f-ae2e-af1378270f32" />
 
-### Channels (<span style="color:red">show in red</span>)
+### Channels (show in red)
+
+Channels are where you have conversations with other users of Raven (or Meshtastic or MeshCore ... but more on that later). By default you have three channels:
+
+* AREDN
+* Meshtastic
+* MeshCore
+
+Of these AREDN is the default and is shared with everyone running Raven. It cannot be deleted and is a common place for everyone to start talking. However, you'll probably create more channels over time for specific topics of conversation.
+
+You can select different channels here just by clicking on their names.
 
 ### Nodes (show in blue)
 
+Nodes is an actively updating list of recently seen nodes. Every time a node sends out a message is will appear at the top of this list. This gives you some idea of who is active on the platform.
+
 ### Message Composer (show in yellow)
 
+The message compose is where you write and post your messages to the currently selected channel. On the bottom/right of the compose screen is a character counter letting you know how long you message can be and how much more you can type.
+
+Some channels, such as the AREDN one, let you post images which are shared with other users.
+
 ### Messages (show in orange)
+
+This shows the most recently received messags on the currently selected channel.
