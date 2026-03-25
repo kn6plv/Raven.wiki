@@ -12,7 +12,7 @@ Below is the main screen with each of the four main application areas circled in
 
 <img width="889" height="472" alt="Main Application" src="https://github.com/user-attachments/assets/856c9704-2e8f-427f-ae2e-af1378270f32" />
 
-## Channels (show in red)
+## Channels (red)
 
 Channels are where you have conversations with other users of Raven (or Meshtastic or MeshCore ... but more on that later). By default you have three channels:
 
@@ -26,18 +26,18 @@ You can select different channels here just by clicking on their names.
 
 Each channel is badged showing how many unread messages are currently waiting.
 
-## Nodes (show in blue)
+## Nodes (blue)
 
 Nodes is an actively updating list of recently seen nodes. Every time a node sends out a message is will appear at the top of this list. This gives you some idea of who is active on the platform.
 
 The top of the Node list has a filter box allowing you to search for nodes based on their name and platform.
 
-## Message Composer (show in yellow)
+## Message Composer (yellow)
 
 The message compose is where you write and post your messages to the currently selected channel. On the bottom/right of the compose screen is a character counter letting you know how long you message can be and how much more you can type.
 
 Some channels, such as the AREDN one, let you post images which are shared with other users.
 
-## Messages (show in orange)
+## Messages (orange)
 
 This shows the most recently received messags on the currently selected channel.
