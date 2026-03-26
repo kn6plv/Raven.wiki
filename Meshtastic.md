@@ -4,11 +4,20 @@ You should only enable the Meshtastic bridge if you have an appropriate Meshtast
 
 ## Hardware
 
-... TODO ...
+To bridge Meshtastic to AREDN we require a Meshtastic device with an ethernet connector and one able to support Meshtastic over LAN (see the original announcement here https://meshtastic.org/blog/meshtastic-2-6-preview/#meshtastic-over-lan-udp--now-on-esp32). While many devices should work, we have only tested and verified using **meshtasticd**, which runs Meshtastic on a Raspberry Pi using a LoRa Hat such as the MeshAdv Pi Hat v1.1 from FrequencyLabs.
+
+![MeshAdv Pi Hat v1.1](https://github.com/user-attachments/assets/0c8b7f88-77e6-47c2-9c10-3e935a09bebd)
+
+The steps to build and configure this hardware can be found here https://github.com/chrismyers2000/MeshAdv-Pi-Hat
 
 ## Configuration
 
-... TODO ...
+Once built and configured as a Meshtastic device, we must configure it to work with Raven:
+
+1. On the Raspberry Pi, install the Python Meshtastic CLI tools (see https://meshtastic.org/docs/software/python/cli/) if you didn't already.
+2. Run the command `meshtastic --set network.enabled_protocols 1` to enable UDP over LAN.
+3. Set a static IP address on the Raspberry Pi. Without this setting, on reboot, **meshtasticd** will start running before the node has an IP from your DHCP server and will never notice when it eventually gets one. Consequently you will never receive any UDP traffic from the device.
+4. Reboot
 
 # Raven Configuration
 
@@ -29,3 +38,7 @@ If the override file contains no other changes it would look like this:
 Restart Raven by typing `/etc/init.d/raven restart`.
 
 Raven will now be configured to received Meshtastic traffic from the Meshtastic device connected to the node's LAN network, and will forward traffic to the same Meshtastic device when necessary.
+
+# Meshtastic Channel Setting
+
+Any Raven instance on your AREDN network can now receive Meshtastic messages. However your Raven Meshtastic channel ID must also match the Meshtastic preset of this device for this to happen. If you don't see any messages, this is probably why.
