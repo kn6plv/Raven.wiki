@@ -6,7 +6,7 @@ A Raven instance is unique to the node it's installed on. It's your place to sen
 
 Here you see the Raven icon outlined in red. Clicking this icon launches the Raven application in a new browser tab.
 
-# Main page
+# The Basics
 
 Below is the main screen with each of the four main application areas circled in a different color.
 
@@ -20,7 +20,7 @@ Channels are where you have conversations with other users of Raven (or Meshtast
 * Meshtastic
 * MeshCore
 
-Of these AREDN is the default and is shared with everyone running Raven. It cannot be deleted and is a common place for everyone to start talking. However, you'll probably create more channels over time for specific topics of conversation.
+Of these AREDN is the default and is shared with everyone running Raven. It cannot be deleted and is a common place for everyone to start talking. However, you'll probably create more channels over time for specific topics or purposed, or for channels you want to share with Meshtastic or MeshCore users.
 
 You can select different channels here just by clicking on their names.
 
@@ -41,3 +41,7 @@ Some channels, such as the AREDN one, let you post images which are shared with 
 ## Messages (orange)
 
 This shows the most recently received messags on the currently selected channel.
+
+# Posting a message
+
+To post a message simply select the Message Composer box at the bottom of the page (show in yellow) and start typing. To send your completed message just hit **RETURN**. The message will be posted on the current channel. To post on a different channel just click the appropriate channel name first.
