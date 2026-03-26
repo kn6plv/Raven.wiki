@@ -7,8 +7,8 @@ Raven is a decentralized mesh messaging platform for AREDN© with the ability to
 * [Integrating with other mesh platforms](Integrations)
 
 * [Advanced configuration](Advanced-Configuration)
+> * [Supernodes](Supernodes)
 > * [Text Stores](Text-Stores)
-> * [Supernodes](../Supernodes)
 > * [Bridges](Bridges)
 >> * [Meshtastic](Meshtastic)
 >> * [MeshCore](MeshCore)
