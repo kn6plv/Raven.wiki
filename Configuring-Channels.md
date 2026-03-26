@@ -8,6 +8,8 @@ The initial installation of Raven comes with three channels (see below). You can
 
 The channels provide access to the primary AREDN, Meshtastic and MeshCore messaging channels. If neither Meshtastic or MeshCore are available on your network you can easily remove the (or any other channel) by hitting the **minus button** to the right of each row.
 
+Note that messages on the default AREDN channel are **never shared** on the Meshtastic or MeshCore networks.
+
 # Adding a Channel
 
 You add a new channel by pressing the **plus icon** on the right of any current channel. A new channel will be created immediately below that row, looking like this:
@@ -18,7 +20,7 @@ A new channel needs a **name** and a **key**. Together these items uniquely iden
 
 ## Keys
 
-If you have been given a channel name and key by another party, just copy those value into the fields here. It not, you can add your own channel name and then generate a key using the **new key** dropdown shown below:
+If you have been given a channel name and key by another party, just copy those value into the fields here. We support both Meshtastic and MeshCore key formats. If not, you can add your own channel name and then generate a key using the **new key** dropdown shown below:
 
 <img width="193" height="450" alt="NewKey" src="https://github.com/user-attachments/assets/5e8f17c3-c6fb-4824-b3c1-8713ea941327" />
 
@@ -30,6 +32,10 @@ The dropdown offers you a number of options for keys:
 * _MeshCore_ - MeshCore uses a single, well known, key for its primary channel. This options provides this.
 
 Any of these key choices work within the AREDN network to identify your channel, but you may choose specific ones to be compatible with other networks.
+
+## Hash Channel Names
+
+If you start the name of channel with a hash \# symbol, the key will be automatically generated for you based on the name. This is a MeshCore feature to allow people quick create shared channels without having to share complex keys. Channels created in this way can be used in Raven, MeshCore and Meshtastic.
 
 ## Max messages
 
