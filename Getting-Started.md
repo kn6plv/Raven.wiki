@@ -14,7 +14,7 @@ Below is the main screen with each of the four main application areas circled in
 
 ## Channels (red)
 
-Channels are where you have conversations with other users of Raven (or Meshtastic or MeshCore ... but more on that later). By default you have three channels:
+Channels are where you have conversations with other users of Raven (or Meshtastic or MeshCore). By default you have three channels:
 
 * AREDN
 * Meshtastic
@@ -24,7 +24,7 @@ Of these AREDN is the default and is shared with everyone running Raven. It cann
 
 You can select different channels here just by clicking on their names.
 
-Each channel is badged showing how many unread messages are currently waiting.
+Each channel is badged showing how many unread messages are currently waiting. These badges will increase in real time as message arrive.
 
 ## Nodes (blue)
 
@@ -40,7 +40,7 @@ Some channels, such as the AREDN one, let you post images which are shared with 
 
 ## Messages (orange)
 
-This shows the most recently received messags on the currently selected channel.
+This shows the most recently received messages on the currently selected channel. This window is updated in real time as messages arrive. If you are already at the bottom of the message list, new message scroll in automatically. If not, message are added "below the fold" waiting for you to scroll down to read them, and the channel badge will be incremented to show how many are pending.
 
 # Posting a message
 
