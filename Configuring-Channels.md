@@ -31,7 +31,7 @@ The dropdown offers you a number of options for keys:
 * _Meshtastic_ - The next group of keys match the various primary operating presets of Meshtastic devices and let your Raven device shared message with the appropriate primary Meshtastic channel. When using these keys you should select the one which matches the Meshtastic preset for your local Meshtastic network. For example, in the Bay Area the Meshtastic preset is **MediumFast**.
 * _MeshCore_ - MeshCore uses a single, well known, key for its primary channel. This options provides this.
 
-Any of these key choices work within the AREDN network to identify your channel, but you may choose specific ones to be compatible with other networks.
+Any of these key choices work within Raven to identify your channel, but you may choose specific ones to be compatible with other networks if you want to see your message there too.
 
 ## Hash Channel Names
 
