@@ -2,7 +2,7 @@
 
 The initial installation of Raven comes with three channels (see below):
 
-<img width="900" height="170" alt="Channels" src="https://github.com/user-attachments/assets/04960006-516b-40c5-b127-7ee49f6e3e7e" />
+<img width="900" height="177" alt="Channels" src="https://github.com/user-attachments/assets/9265db5b-4771-401f-bb4d-be803ee5f397" />
 
 <br>
 
@@ -10,7 +10,7 @@ The channels provide access to the primary AREDN, Meshtastic and MeshCore messag
 
 # Adding a Channel
 
-<img width="298" height="459" alt="NewKey" src="https://github.com/user-attachments/assets/95071ffa-0845-4acf-a2fa-72b84963df36" />
+<img width="193" height="450" alt="NewKey" src="https://github.com/user-attachments/assets/5e8f17c3-c6fb-4824-b3c1-8713ea941327" />
 
 # Remove a Channel
 
