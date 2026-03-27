@@ -14,10 +14,11 @@ The steps to build and configure this hardware can be found here https://github.
 
 Once built and configured as a Meshtastic device, we must configure it to work with Raven:
 
-1. On the Raspberry Pi, install the Python Meshtastic CLI tools (see https://meshtastic.org/docs/software/python/cli/) if you didn't already.
-2. Run the command `meshtastic --set network.enabled_protocols 1` to enable UDP over LAN.
-3. Set a static IP address on the Raspberry Pi. Without this setting, on reboot, **meshtasticd** will start running before the node has an IP from your DHCP server and will never notice when it eventually gets one. Consequently you will never receive any UDP traffic from the device.
-4. Reboot
+1. Connect the Pi to your AREDN node running Raven. It should be a LAN device.
+2. On the Raspberry Pi, install the Python Meshtastic CLI tools (see https://meshtastic.org/docs/software/python/cli/) if you didn't already.
+3. Run the command `meshtastic --set network.enabled_protocols 1` to enable UDP over LAN.
+4. Set a static IP address on the Raspberry Pi. Without this setting, on reboot, **meshtasticd** will start running before the node has an IP from your DHCP server and will never notice when it eventually gets one. Consequently you will never receive any UDP traffic from the device.
+5. Reboot
 
 # Raven Configuration
 
