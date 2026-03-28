@@ -28,11 +28,26 @@ To enable the Meshtastic bridge, edit `raven.conf.override` (see [Advanced Confi
 "meshtastic": {}
 ```
 
-If the override file contains no other changes it would look like this:
+The final override file might look something like this, with the new "meshtastic" entry near the top.
 
 ```
 {
-  "meshtastic: {}
+  "meshtastic": {
+  },
+  "channels": [
+    {
+      "namekey": "AREDN og==",
+      "telemetry": true
+    },
+    {
+      "namekey": "LongFast AQ==",
+      "telemetry": true,
+      "meshtastic": true
+    },
+    {
+      "namekey": "MeshCore izOH6cXN6mrJ5e26oRXNcg=="
+    }
+  ]
 }
 ```
 
