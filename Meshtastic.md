@@ -25,15 +25,16 @@ Once built and configured as a Meshtastic device, we must configure it to work w
 To enable the Meshtastic bridge, edit `raven.conf.override` (see [Advanced Configuration](Advanced-Configuration) for details) and add the following as a top-level JSON key:
 
 ```
-"meshtastic": {}
+"meshtastic": {},
 ```
+
+Essentially paste that line immediately after the first opening **{** in the file.
 
 The final override file might look something like this, with the new "meshtastic" entry near the top.
 
 ```
 {
-  "meshtastic": {
-  },
+  "meshtastic": {},
   "channels": [
     {
       "namekey": "AREDN og==",
