@@ -28,9 +28,9 @@ To enable the Meshtastic bridge, edit `raven.conf.override` (see [Advanced Confi
 "meshtastic": {},
 ```
 
-Essentially paste that line immediately after the first opening **{** in the file.
+Essentially paste that line immediately after the first opening **{** in the file. Do not delete anything already in this file.
 
-The final override file might look something like this, with the new "meshtastic" entry near the top.
+The final override file **might** look something like this, with the new "meshtastic" entry near the top; but your file might be different. What matters is that the meshtastic entry has been added in the correct place.
 
 ```
 {
