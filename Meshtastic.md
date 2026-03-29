@@ -58,4 +58,4 @@ Raven will now be configured to received Meshtastic traffic from the Meshtastic 
 
 # Meshtastic Channel Setting
 
-Any Raven instance on your AREDN network can now receive Meshtastic messages. However your Raven Meshtastic channel ID must also match the Meshtastic preset of this device for this to happen. If you don't see any messages, this is probably why.
+Any Raven instance on your AREDN network can now receive Meshtastic messages. However your Raven Meshtastic channel ID must also match the Meshtastic modem preset of this device for this to happen (see https://meshtastic.org/docs/configuration/radio/lora/#modem-preset). If you don't see any messages, this is probably why.
