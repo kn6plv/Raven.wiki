@@ -16,7 +16,7 @@ You add a new channel by pressing the **plus icon** on the right of any current 
 
 <img width="800" height="40" alt="New Channel" src="https://github.com/user-attachments/assets/53ffaea3-fc95-4b3b-aa7f-43007c40ddb8" />
 
-A new channel needs a **name** and a **key**. Together these items uniquely identify this channel within the messaging system. The key is also used to cryptographically secure the channel data when it is transmitted across Meshtastic or MeshCore networks. We **do not** encrypt traffic within the AREDN network.
+A new channel needs a **Name** and a **ID or Key**. Together these items uniquely identify this channel within the messaging system. The key is also used to cryptographically secure the channel data when it is transmitted across Meshtastic or MeshCore networks. We **do not** encrypt traffic within the AREDN network.
 
 ## Keys
 
