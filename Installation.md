@@ -21,3 +21,6 @@ The first time you install Raven, it may take a little time to complete as it mu
 
 Once installed you can start using it (see [Getting Started](Getting-Started)).
 
+# Updates
+
+During alpha testing (i.e. now) Raven with attempt to auto-update itself once per day.
