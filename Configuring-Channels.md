@@ -28,8 +28,8 @@ If you have been given a channel name and key by another party, just copy those 
 
 The dropdown offers you a number of options for keys:
 
-* _1 byte & 128 bit_ - These keys are compatible with Meshtastic. If you intent to use this channel on a Meshtastic device then these keys will work there.
-* _256 bit_ - These keys are compatible with Meshtastic and MeshCore. Using these gives you the most flexibility in how you share your channel.
+* _1 byte & 256 bit_ - These keys are compatible with Meshtastic. If you intent to use this channel on a Meshtastic device then these keys will work there.
+* _128 bit_ - These keys are compatible with Meshtastic and MeshCore. Using these gives you the most flexibility in how you share your channel.
 * _Meshtastic_ - The next group of keys match the various modem presets of Meshtastic devices (see https://meshtastic.org/docs/configuration/radio/lora/#modem-preset) and lets your Raven node share messages with the appropriate primary Meshtastic channel. When using these keys you should select the one which matches the Meshtastic modem preset for your local Meshtastic network. For example, in the Bay Area the Meshtastic modem preset is **MediumFast**.
 * _MeshCore_ - MeshCore uses a single, well known, key for its primary channel. This options provides this.
 
