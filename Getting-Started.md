@@ -26,6 +26,10 @@ You can select different channels here just by clicking on their names.
 
 Each channel is badged showing how many unread messages are currently waiting. These badges will increase in real time as message arrive.
 
+### Meshtastic Channel
+
+By default, the Meshtastic channel looks for _Long Fast_ Meshtastic messages. This is the Meshtastic default, but may not be what your region uses. To change this see [Configuring Channels](Configuring-Channels).
+
 ## Nodes (blue)
 
 Nodes is an actively updating list of recently seen nodes. Every time a node sends out a message is will appear at the top of this list. This gives you some idea of who is active on the platform.
