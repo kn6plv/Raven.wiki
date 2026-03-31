@@ -37,7 +37,7 @@ Any of these key choices work within Raven to identify your channel, but you may
 
 ## Hash Channel Names
 
-If you start the name of channel with a hash \# symbol, the key will be automatically generated for you based on the name. This is a MeshCore feature to allow people quick create shared channels without having to share complex keys. Channels created in this way can be used in Raven, MeshCore and Meshtastic.
+If you start the name of channel with a hash \# symbol, the key will be automatically generated for you based on the name and cannot be changed. This is a MeshCore feature to allow people quick create shared channels without having to share complex keys. Channels created in this way can be used in Raven, MeshCore and Meshtastic.
 
 ## Max messages
 
