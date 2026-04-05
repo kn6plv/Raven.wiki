@@ -56,6 +56,8 @@ Restart Raven by typing `/etc/init.d/raven restart`.
 
 Raven will now be configured to received Meshtastic traffic from the Meshtastic device connected to the node's LAN network, and will forward traffic to the same Meshtastic device when necessary.
 
+**Note:** Meshtastic uses a multicast address to send and receive messages, so you don't need to specify an address in your configuration.
+
 # Meshtastic Channel Setting
 
 Any Raven instance on your AREDN network can now receive Meshtastic messages. However your Raven Meshtastic channel ID must also match the Meshtastic modem preset of this device for this to happen (see https://meshtastic.org/docs/configuration/radio/lora/#modem-preset). If you don't see any messages, this is probably why.
