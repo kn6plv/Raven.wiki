@@ -12,7 +12,7 @@ These instructions use the WisBlock system; specifically the WisBlock Base (RAK1
 
 ![MeshCoreBridge](https://github.com/user-attachments/assets/2c7bf923-471e-4d0b-9572-c0f63094652d)
 
-The picture above shows the Raspberry Pi (hidden under a PoE HAT) connected to the WisBlock boards via a USB cable and 3-wire ribbon serial connector. The PoE HAT allows powering and communicating with the board to be done over a single ethernet cable.
+The picture above shows the Raspberry Pi (hidden under a PoE HAT) connected to the WisBlock boards via a USB cable and 3-wire ribbon serial cable. The PoE HAT allows powering and communicating with the board over a single ethernet cable.
 
 ## Configuration
 
