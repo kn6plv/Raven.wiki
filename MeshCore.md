@@ -16,6 +16,8 @@ The picture above shows the Raspberry Pi (hidden under a PoE HAT) connected to t
 
 ## Bridging Software
 
+To copy MeshCore packets between the MeshCore node and the local network, the Raspberry Pi must run a Bridge application. The current version is available here https://github.com/kn6plv/MeshCore2Net (NOTE: This application needs *a lot of work*)
+
 ... TODO ...
 
 ## Configuration
