@@ -14,6 +14,10 @@ These instructions use the WisBlock system; specifically the WisBlock Base (RAK1
 
 The picture above shows the Raspberry Pi (hidden under a PoE HAT) connected to the WisBlock boards via a USB cable and 3-wire ribbon serial cable. The PoE HAT allows powering and communicating with the board over a single ethernet cable.
 
+## MeshCore Configuration
+
+... TODO ...
+
 ## Bridging Software
 
 To copy MeshCore packets between the MeshCore node and the local network, the Raspberry Pi must run a Bridge application. The current version is available here https://github.com/kn6plv/MeshCore2Net and is written in JavaScript to run on NodeJS.
