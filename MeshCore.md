@@ -20,9 +20,12 @@ The picture above shows the Raspberry Pi (hidden under a PoE HAT) connected to t
 
 ### MeshCore Configuration
 
-The MeshCore node must be configure. We use the Python tools to do this; see https://github.com/meshcore-dev/meshcore-cli
+The MeshCore node must be configure. We use the Python tools to do this; see https://github.com/meshcore-dev/meshcore-cli. We will not go into detail on how to configure a MeshCore node; there are plenty of better places to learn about that.
 
-... TODO ...
+After configuration we need to retrieve the node's public key which we will need later. You can do this with the following command:
+```
+meshcli -s /dev/ttyACM0 -r get public.key
+```
 
 ## Bridging Software
 
