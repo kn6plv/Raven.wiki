@@ -14,7 +14,13 @@ These instructions use the WisBlock system; specifically the WisBlock Base (RAK1
 
 The picture above shows the Raspberry Pi (hidden under a PoE HAT) connected to the WisBlock boards via a USB cable and 3-wire ribbon serial cable. The PoE HAT allows powering and communicating with the board over a single ethernet cable.
 
-## MeshCore Configuration
+### Install MeshCore firmware
+
+... TODO ...
+
+### MeshCore Configuration
+
+The MeshCore node must be configure. We use the Python tools to do this; see https://github.com/meshcore-dev/meshcore-cli
 
 ... TODO ...
 
