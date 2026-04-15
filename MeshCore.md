@@ -22,11 +22,24 @@ To copy MeshCore packets between the MeshCore node and the local network, the Ra
 
 ### Install NodeJS
 
-... TODO ...
+The are various ways you might install NodeJS on the Raspberry Pi, but we want to use the official instruction here - https://github.com/nvm-sh/nvm#installing-and-updating
+
+Please run these as root so NodeJS is installed in the correct location for the bridge service to find it.
 
 ### Install MeshCore2Net
 
-... TODO ...
+Before installing and running the bridge make sure you have successfully install NodeJS following the instructions above. You will also need to have installed `git`.
+
+Now, to install and run the bridge, follow these steps:
+
+```
+cd /root
+git clone https://github.com/kn6plv/MeshCore2Net.git
+cd MeshCore2Net
+./install.sh
+```
+
+Assuming everything goes well, the bridge will now be running, and will run as a service even after a reboot.
 
 # Raven Configuration
 
