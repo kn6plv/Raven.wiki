@@ -1,3 +1,5 @@
+**[NOTE: These instruction are incomplete]**
+
 You should only enable the MeshCore bridge if you have an appropriate MeshCore device connected to the LAN interface on your Raven node.
 
 # MeshCore Bridge
