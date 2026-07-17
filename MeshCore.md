@@ -61,14 +61,20 @@ Assuming everything goes well, the bridge will now be running, and will run as a
 To enable the MeshCore bridge, edit `raven.conf.override` (see [Advanced Configuration](Advanced-Configuration) for details) and add the following as a top-level JSON key:
 
 ```
-"meshcore": {}
+"meshcore":
+{
+  "bridgekey": "<previously retrieved public key goes here>"
+}
 ```
 
-If the override file contains no other changes it would look like this:
+If the override file contains no other changes it might look like this:
 
 ```
 {
-  "meshcore: {}
+  "meshcore:
+  {
+    "bridgekey": "B16E9D4E970895DD5D2FD24809FF46EAF6651076492A056AA8C25642F2C79B9E"
+  }
 }
 ```
 
