@@ -25,16 +25,20 @@ Once built and configured as a Meshtastic device, we must configure it to work w
 To enable the Meshtastic bridge, edit `raven.conf.override` (see [Advanced Configuration](Advanced-Configuration) for details) and add the following as a top-level JSON key:
 
 ```
-"meshtastic": {},
+"meshtastic": { "preset": "LongFast" },
 ```
 
 Essentially paste that line immediately after the first opening **{** in the file. Do not delete anything already in this file.
+
+Set the `preset` to match the preset of the attached hardware. The default preset is `LongFast` but it might be different in your area.
 
 The final override file **might** look something like this, with the new "meshtastic" entry near the top; but your file might be different. What matters is that the meshtastic entry has been added in the correct place.
 
 ```
 {
-  "meshtastic": {},
+  "meshtastic": {
+    "preset": "LongFast"
+  },
   "channels": [
     {
       "namekey": "AREDN og==",
