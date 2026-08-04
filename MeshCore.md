@@ -18,7 +18,9 @@ The picture above shows the Raspberry Pi (hidden under a PoE HAT) connected to t
 
 ### Install MeshCore firmware
 
-... TODO ...
+While the standard MeshCore software will relay received packets to the serial, and transmit packets received from the serial, MeshCore does not build firmware with serial enabled by default. Fortunately, other people make pre-build firmware images with serial enabled. See [https://stuff.cisien.com/firmware.html](https://stuff.cisien.com/firmware.html) for up-to-date firmware. We will use the firmware listed under __RAK_4631_REPEATER_BRIDGE_RS232_SERIAL1__
+
+Flash this firmware using the standard MeshCore Flasher [https://meshcore.io/flasher](https://meshcore.io/flasher). When offered, select the custom firmware option and use the firmware downloaded from the above site.
 
 ### MeshCore Configuration
 
