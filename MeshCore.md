@@ -29,7 +29,7 @@ The MeshCore node must be configure. We use the Python tools to do this; see htt
 There are some extra configuration steps required to enable the bridge mode. Use the following commands to configure this:
 ```
 meshcli -s /dev/ttyACM0 -r set bridge.enabled on
-meshcli -s /dev/ttyACM0 -r set bridge.delay 0
+meshcli -s /dev/ttyACM0 -r set bridge.delay 500
 meshcli -s /dev/ttyACM0 -r set bridge.source rx
 ```
 
