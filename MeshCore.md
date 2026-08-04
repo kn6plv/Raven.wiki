@@ -26,7 +26,7 @@ Flash this firmware using the standard MeshCore Flasher [https://meshcore.io/fla
 
 The MeshCore node must be configure. We use the Python tools to do this; see https://github.com/meshcore-dev/meshcore-cli. We will not go into detail on generally configuring a MeshCore node; there are plenty of better places to learn about that.
 
-There are some extra configuration steps required to enable the bridge mode. Use the following command to configure this:
+There are some extra configuration steps required to enable the bridge mode. Use the following commands to configure this:
 ```
 meshcli -s /dev/ttyACM0 -r set bridge.enabled on
 meshcli -s /dev/ttyACM0 -r set bridge.delay 0
