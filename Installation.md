@@ -10,7 +10,7 @@ We recommend choosing a node with the following characteristics:
 
 # Installing the Raven package
 
-You can find the latest Raven installation package here https://github.com/kn6plv/Raven We distribute Raven as two different packages; an IPK and an APK.
+You can find the latest Raven installation package here [[https://github.com/kn6plv](https://github.com/kn6plv/Raven)]. We distribute Raven as two different packages; an IPK and an APK.
 
 * **IPK** is used to install Raven on AREDN release 4.26.1.0. We don't recommend installing on earlier versions.
 * **APK** is used to install Raven on Nightly Builds and releases after 4.26.1.0.
