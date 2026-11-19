@@ -1,6 +1,6 @@
 <img width="183" height="61" alt="Logo" src="https://github.com/user-attachments/assets/54a15139-3004-47a3-bd23-861d00b5e220" />
 
-Raven is a decentralized mesh messaging platform for [AREDN©](https://www.arednmesh.org/) with the ability to bridge messages from AREDN to other message platform. 
+Raven is a decentralized mesh messaging platform for [AREDN©](https://www.arednmesh.org/) with the ability to bridge messages from AREDN to other messaging platforms. 
 
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
